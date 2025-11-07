@@ -1,5 +1,5 @@
 {
-    "name": "@coinstats/coinstats-mcp",
+    "name": "@iflow-mcp/coinstats-mcp",
     "version": "1.0.6",
     "description": "MCP server for CoinStats API integration",
     "main": "dist/index.js",
